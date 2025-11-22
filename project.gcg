@@ -1,0 +1,226 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CircuitGroup Version="1.2">
+  <Circuit>
+    <Gates>
+      <Gate Type="UserInput" Name="UserInput" ID="1">
+        <Point X="660.35808769251457" Y="405.79643428823744" Angle="0" />
+      </Gate>
+      <Gate Type="UserInput" Name="UserInput" ID="2">
+        <Point X="661.95808769251471" Y="472.79643428823749" Angle="0" />
+      </Gate>
+      <Gate Type="UserInput" Name="UserInput" ID="3">
+        <Point X="661.95808769251471" Y="537.79643428823749" Angle="0" />
+      </Gate>
+      <Gate Type="UserInput" Name="UserInput" ID="4">
+        <Point X="661.95808769251471" Y="601.79643428823749" Angle="0" />
+      </Gate>
+      <Gate Type="UserInput" Name="UserInput" ID="5">
+        <Point X="661.95808769251471" Y="729.79643428823749" Angle="0" />
+      </Gate>
+      <Gate Type="UserInput" Name="UserInput" ID="6">
+        <Point X="661.95808769251471" Y="793.79643428823886" Angle="0" />
+      </Gate>
+      <Gate Type="UserInput" Name="UserInput" ID="7">
+        <Point X="661.95808769251471" Y="857.79643428823886" Angle="0" />
+      </Gate>
+      <Gate Type="UserInput" Name="UserInput" ID="8">
+        <Point X="661.95808769251471" Y="921.79643428823874" Angle="0" />
+      </Gate>
+      <Gate Type="Xor" Name="Xor" ID="9">
+        <Point X="981.95808769251244" Y="505.79643428823738" Angle="0" />
+      </Gate>
+      <Gate Type="Xor" Name="Xor" ID="10">
+        <Point X="981.95808769251244" Y="633.79643428823749" Angle="0" />
+      </Gate>
+      <Gate Type="Xor" Name="Xor" ID="11">
+        <Point X="981.95808769251244" Y="569.79643428823749" Angle="0" />
+      </Gate>
+      <Gate Type="Xor" Name="Xor" ID="12">
+        <Point X="981.95808769251244" Y="697.79643428823749" Angle="0" />
+      </Gate>
+      <Gate Type="Not" Name="Not" ID="13">
+        <Point X="1461.1646810991074" Y="603.0491815409847" Angle="0" />
+      </Gate>
+      <Gate Type="Not" Name="Not" ID="14">
+        <Point X="1461.1646810991074" Y="667.0491815409847" Angle="0" />
+      </Gate>
+      <Gate Type="Not" Name="Not" ID="15">
+        <Point X="1461.1646810991074" Y="731.0491815409847" Angle="0" />
+      </Gate>
+      <Gate Type="Not" Name="Not" ID="16">
+        <Point X="1461.1646810991074" Y="795.0491815409847" Angle="0" />
+      </Gate>
+      <Gate Type="And" Name="And" ID="17" NumInputs="2">
+        <Point X="1749.1646810991074" Y="667.0491815409847" Angle="0" />
+      </Gate>
+      <Gate Type="And" Name="And" ID="18" NumInputs="2">
+        <Point X="1749.1646810991074" Y="731.0491815409847" Angle="0" />
+      </Gate>
+      <Gate Type="And" Name="And" ID="19" NumInputs="2">
+        <Point X="1845.1646810991083" Y="699.0491815409847" Angle="0" />
+      </Gate>
+      <Gate Type="UserInput" Name="UserInput" ID="20">
+        <Point X="480" Y="288" Angle="0" />
+      </Gate>
+      <Gate Type="UserOutput" Name="UserOutput" ID="21">
+        <Point X="1197.4284173628434" Y="502.1261046179078" Angle="0" />
+      </Gate>
+      <Gate Type="UserOutput" Name="UserOutput" ID="22">
+        <Point X="1197.4284173628434" Y="569.6425881343913" Angle="0" />
+      </Gate>
+      <Gate Type="UserOutput" Name="UserOutput" ID="23">
+        <Point X="1199.1207250551497" Y="690.90632439812919" Angle="0" />
+      </Gate>
+      <Gate Type="UserOutput" Name="UserOutput" ID="24">
+        <Point X="1199.1866591210855" Y="631.88434637614967" Angle="0" />
+      </Gate>
+      <Gate Type="Comment" Name="Comment" ID="25">
+        <Point X="399.60010371591511" Y="282.17387616925936" Angle="0" />
+        <Comment>ON/OFF</Comment>
+      </Gate>
+      <Gate Type="Comment" Name="Comment" ID="26">
+        <Point X="497.11835705278429" Y="502.55737704918033" Angle="0" />
+        <Comment>Preset Values</Comment>
+      </Gate>
+      <Gate Type="Comment" Name="Comment" ID="27">
+        <Point X="499.67914391906049" Y="818.31524209582813" Angle="0" />
+        <Comment>User Values</Comment>
+      </Gate>
+      <Gate Type="Comment" Name="Comment" ID="28">
+        <Point X="1263.8307282138421" Y="564.41517557523673" Angle="0" />
+        <Comment>Sensor 2 LED</Comment>
+      </Gate>
+      <Gate Type="Comment" Name="Comment" ID="29">
+        <Point X="1268.5779809610949" Y="504.9866041466654" Angle="0" />
+        <Comment>Sensor 1 LED</Comment>
+      </Gate>
+      <Gate Type="Comment" Name="Comment" ID="30">
+        <Point X="1265.0614974446112" Y="700.15143931150055" Angle="0" />
+        <Comment>Sensor 4 LED</Comment>
+      </Gate>
+      <Gate Type="Comment" Name="Comment" ID="31">
+        <Point X="1264.1823765654904" Y="636.854736014797" Angle="0" />
+        <Comment>Sensor 3 LED</Comment>
+      </Gate>
+      <Gate Type="Comment" Name="Comment" ID="32">
+        <Point X="2195.0084669428943" Y="518.55737704918045" Angle="0" />
+        <Comment>Buzzer</Comment>
+      </Gate>
+      <Gate Type="UserOutput" Name="UserOutput" ID="33">
+        <Point X="2208" Y="576" Angle="0" />
+      </Gate>
+      <Gate Type="Not" Name="Not" ID="34">
+        <Point X="1978.6666666666667" Y="642.66666666666663" Angle="0" />
+      </Gate>
+      <Gate Type="And" Name="And" ID="35" NumInputs="2">
+        <Point X="2080" Y="576" Angle="0" />
+      </Gate>
+    </Gates>
+    <Wires>
+      <Wire>
+        <From ID="5" Port="0" />
+        <To ID="9" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="1" Port="0" />
+        <To ID="9" Port="1" />
+      </Wire>
+      <Wire>
+        <From ID="7" Port="0" />
+        <To ID="10" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="3" Port="0" />
+        <To ID="10" Port="1" />
+      </Wire>
+      <Wire>
+        <From ID="6" Port="0" />
+        <To ID="11" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="2" Port="0" />
+        <To ID="11" Port="1" />
+      </Wire>
+      <Wire>
+        <From ID="8" Port="0" />
+        <To ID="12" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="4" Port="0" />
+        <To ID="12" Port="1" />
+      </Wire>
+      <Wire>
+        <From ID="9" Port="0" />
+        <To ID="13" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="11" Port="0" />
+        <To ID="14" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="10" Port="0" />
+        <To ID="15" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="12" Port="0" />
+        <To ID="16" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="14" Port="0" />
+        <To ID="17" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="13" Port="0" />
+        <To ID="17" Port="1" />
+      </Wire>
+      <Wire>
+        <From ID="16" Port="0" />
+        <To ID="18" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="15" Port="0" />
+        <To ID="18" Port="1" />
+      </Wire>
+      <Wire>
+        <From ID="18" Port="0" />
+        <To ID="19" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="17" Port="0" />
+        <To ID="19" Port="1" />
+      </Wire>
+      <Wire>
+        <From ID="9" Port="0" />
+        <To ID="21" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="11" Port="0" />
+        <To ID="22" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="12" Port="0" />
+        <To ID="23" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="10" Port="0" />
+        <To ID="24" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="35" Port="0" />
+        <To ID="33" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="19" Port="0" />
+        <To ID="34" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="34" Port="0" />
+        <To ID="35" Port="0" />
+      </Wire>
+      <Wire>
+        <From ID="20" Port="0" />
+        <To ID="35" Port="1" />
+      </Wire>
+    </Wires>
+  </Circuit>
+</CircuitGroup>
